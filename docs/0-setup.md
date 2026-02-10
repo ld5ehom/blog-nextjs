@@ -1,4 +1,4 @@
-# Setup
+# [Setup](https://github.com/ld5ehom/blog-nextjs/commit/b633f06b577f9eb03b35afa444f7412fea57c237)
 
 ## Next.js Install
 
@@ -172,3 +172,8 @@ yarn
 ```
 
 ---
+
+## 정리
+
+- NextJS 프로젝트 설정 - Pages Router
+- Yarm으로 Pacakage Manager 변경
